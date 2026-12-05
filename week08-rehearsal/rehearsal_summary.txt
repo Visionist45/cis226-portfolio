@@ -1,0 +1,22 @@
+System has not been booted with systemd as init system (PID 1). Can't operate.
+Failed to connect to bus: Host is down
+tail: cannot open '/home/labex/driftwood_cron.log' for reading: No such file or directory
+=== 1. Files ===
+total 0
+lrwxrwxrwx 1 labex otterstaff 19 Nov 28 11:01 live -> /srv/driftwood/site
+drwxr-x--- 2 labex otterstaff 29 Nov 28 11:01 private
+drwxr-x--- 3 labex otterstaff 35 Nov 28 11:01 site
+=== 2. Permissions ===
+total 4
+-rw------- 1 labex otterstaff 26 Nov 28 11:01 credentials.txt
+=== 3. Users ===
+uid=5001(intern) gid=5001(intern) groups=5001(intern),5003(otterstaff)
+=== 4. Processes ===
+USER         PID CMD
+=== 5. Services ===
+* * * * * cd /srv && tar -czf $HOME/driftwood_backup.tar.gz driftwood/site && date >> $HOME/driftwood_cron.log
+=== 6. I/O ===
+ 0 /home/labex/stdout_only.txt
+63 /home/labex/stderr_only.txt
+63 total
+
