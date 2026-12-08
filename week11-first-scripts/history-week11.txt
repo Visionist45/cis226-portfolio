@@ -1,0 +1,67 @@
+    1  cd /workspaces/cis226-portfolio
+    2  git pull
+    3  mkdir -p week11-first-scripts
+    4  cd week11-first-scripts
+    5  echo 'source $VIMRUNTIME/defaults.vim' >> ~/.vimrc
+    6  echo 'autocmd FileType * setlocal formatoptions-=cro' >> ~/.vimrc
+    7  vim hello.sh
+    8  bash hello.sh
+    9  ./hello.sh
+   10  chmod +x hello.sh
+   11  ls -l hello.sh
+   12  echo "My shell's PID is $$"
+   13  ./hello.sh
+   14  git add .
+   15  git commit -m "Add hello.sh"
+   16  shop="Driftwood Books"
+   17  echo "Welcome to $shop"
+   18  echo 'Welcome to $shop'
+   19  echo "$shop_sign"
+   20  echo "${shop}_sign"
+   21  shop2 = "Driftwood Books"
+   22  title=Sea Glass and Silence
+   23  bash -c 'echo "Child sees: [$shop]"'
+   24  export shop
+   25  bash -c 'echo "Child sees: [$shop]"'
+   26  today=$(date +%F)
+   27  echo "Today is $today"
+   28  f="/tmp/Sea Glass Report.txt"
+   29  touch "$f"
+   30  ls -l $f
+   31  ls -l "$f"
+   32  title="Sea Glass and Silence"
+   33  vim args.sh
+   34  chmod +x args.sh
+   35  ./args.sh Compass Rose
+   36  ./args.sh "Compass Rose" 2026
+   37  vim greeter.sh
+   38  chmod +x greeter.sh
+   39  ./greeter.sh
+   40  echo Sam | ./greeter.sh
+   41  git add .
+   42  git commit -m "Add args.sh and greeter.sh"
+   43  vim sales.csv
+   44  vim sales-week2.csv
+   45  vim sales.csv
+   46  wc -l sales.csv sales-week2.csv
+   47  git add .
+   48  git commit -m "Add sales files"
+   49  vim opening-report.sh
+   50  chmod +x opening-report.sh
+   51  ./opening-report.sh
+   52  ./opening-report.sh sales-week2.csv
+   53  vim opening-report.sh 
+   54  ./opening-report.sh sales-week2.csv
+   55  vim opening-report.sh
+   56  ./opening-report.sh
+   57  ./opening-report.sh sales-week2.csv
+   58  vim opening-report.sh
+   59  ./opening-report.sh
+   60  ./opening-report.sh sales-week2.csv
+   61  ./opening-report.sh no-such-file.csv
+   62  git add .
+   63  git commit -m "Add opening-report.sh with online revenue"
+   64  cd /workspaces/cis226-portfolio/week11-first-scripts
+   65  {   echo "== Scripts =="; ls -l *.sh;   echo "== Default file =="; echo "Sam" | ./opening-report.sh;   echo "== Week 2 file =="; echo "Sam" | ./opening-report.sh sales-week2.csv; } | tee week11_summary.txt
+   66  vim ../README.md
+   67  history > history-week11.txt
